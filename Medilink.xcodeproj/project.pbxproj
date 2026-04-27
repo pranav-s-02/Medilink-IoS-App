@@ -1,0 +1,872 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2E106ED92F4AA56600BF615C /* PatientSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E106ED82F4AA56600BF615C /* PatientSelectionView.swift */; };
+		2E106EDB2F4AA57600BF615C /* DoctorActionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E106EDA2F4AA57600BF615C /* DoctorActionView.swift */; };
+		2E106EE12F4AAEC800BF615C /* AddPrescriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E106EE02F4AAEC800BF615C /* AddPrescriptionView.swift */; };
+		2E106EE32F4AAEDE00BF615C /* ScheduleCheckupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E106EE22F4AAEDE00BF615C /* ScheduleCheckupView.swift */; };
+		2E106EE52F4AB6F600BF615C /* FeedbackPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E106EE42F4AB6F600BF615C /* FeedbackPopupView.swift */; };
+		2E106EE72F4AB74700BF615C /* PrescriptionPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E106EE62F4AB74700BF615C /* PrescriptionPreviewView.swift */; };
+		2E106EE92F4ABAEB00BF615C /* TwilioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E106EE82F4ABAEB00BF615C /* TwilioManager.swift */; };
+		2E1C13AE2F4A0D3100053CF5 /* Medicine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E1C13AD2F4A0D3100053CF5 /* Medicine.swift */; };
+		2E2ACE6C2F49D4DE00F732AF /* DoctorInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE6B2F49D4DE00F732AF /* DoctorInsightsView.swift */; };
+		2E2ACE6E2F49D55F00F732AF /* Prescription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE6D2F49D55F00F732AF /* Prescription.swift */; };
+		2E2ACE702F49D66800F732AF /* SetCheckupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE6F2F49D66800F732AF /* SetCheckupView.swift */; };
+		2E2ACE742F49D6C200F732AF /* PatientCheckupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE732F49D6C200F732AF /* PatientCheckupView.swift */; };
+		2E2ACE7B2F49F8A400F732AF /* DoctorPrescriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE7A2F49F8A400F732AF /* DoctorPrescriptionView.swift */; };
+		2E2ACE7D2F49F90200F732AF /* PatientPrescriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE7C2F49F90200F732AF /* PatientPrescriptionView.swift */; };
+		2E2ACE7F2F49FC7200F732AF /* PDFGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE7E2F49FC7200F732AF /* PDFGenerator.swift */; };
+		2E2ACE812F49FCB000F732AF /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE802F49FCB000F732AF /* ShareSheet.swift */; };
+		2E2ACE832F49FDEF00F732AF /* CallManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE822F49FDEF00F732AF /* CallManager.swift */; };
+		2E2ACE852F49FEFD00F732AF /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE842F49FEFD00F732AF /* ChatMessage.swift */; };
+		2E2ACE872F49FF5600F732AF /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE862F49FF5600F732AF /* ChatView.swift */; };
+		2E2ACE892F4A003B00F732AF /* PatientInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2ACE882F4A003B00F732AF /* PatientInsightsView.swift */; };
+		2E2ACE8A2F4A05F000F732AF /* Patient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D492F49AD61005C6B84 /* Patient.swift */; };
+		2E2ACE8B2F4A060A00F732AF /* Doctor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D472F49AD17005C6B84 /* Doctor.swift */; };
+		2E2ACE8C2F4A061600F732AF /* Appointment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D4A2F49AD74005C6B84 /* Appointment.swift */; };
+		2E8B1D4C2F49AEFE005C6B84 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D4B2F49AEFE005C6B84 /* AppState.swift */; };
+		2E8B1D4E2F49AF21005C6B84 /* UserRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D4D2F49AF21005C6B84 /* UserRole.swift */; };
+		2E8B1D502F49AFA1005C6B84 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D4F2F49AFA1005C6B84 /* RootView.swift */; };
+		2E8B1D522F49B089005C6B84 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D512F49B089005C6B84 /* LoginView.swift */; };
+		2E8B1D542F49B0AB005C6B84 /* DoctorDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D532F49B0AB005C6B84 /* DoctorDashboardView.swift */; };
+		2E8B1D562F49B119005C6B84 /* PatientDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D552F49B119005C6B84 /* PatientDashboardView.swift */; };
+		2E8B1D582F49B150005C6B84 /* BookAppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D572F49B150005C6B84 /* BookAppointmentView.swift */; };
+		2E8B1D5A2F49B27A005C6B84 /* AppointmentBookingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D592F49B27A005C6B84 /* AppointmentBookingView.swift */; };
+		2E8B1D5C2F49B547005C6B84 /* MyAppointmentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D5B2F49B547005C6B84 /* MyAppointmentsView.swift */; };
+		2E8B1D5E2F49B5A8005C6B84 /* DoctorListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D5D2F49B5A8005C6B84 /* DoctorListView.swift */; };
+		2E8B1D622F49B7B4005C6B84 /* AppointmentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D612F49B7B4005C6B84 /* AppointmentDetailView.swift */; };
+		2E8B1D642F49B974005C6B84 /* AddPatientView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D632F49B974005C6B84 /* AddPatientView.swift */; };
+		2E8B1D662F49BD06005C6B84 /* ViewPatientsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D652F49BD06005C6B84 /* ViewPatientsView.swift */; };
+		2E8B1D682F49BE2C005C6B84 /* HealthTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D672F49BE2C005C6B84 /* HealthTask.swift */; };
+		2E8B1D6A2F49BE8E005C6B84 /* AddTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D692F49BE8E005C6B84 /* AddTaskView.swift */; };
+		2E8B1D6E2F49BF31005C6B84 /* DoctorTasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D6D2F49BF31005C6B84 /* DoctorTasksView.swift */; };
+		2E8B1D702F49BFC8005C6B84 /* PatientTasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D6F2F49BFC8005C6B84 /* PatientTasksView.swift */; };
+		2E8B1D732F49C8EB005C6B84 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D722F49C8EB005C6B84 /* HealthKitManager.swift */; };
+		2E8B1D752F49CD02005C6B84 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E8B1D742F49CD02005C6B84 /* NotificationManager.swift */; };
+		2EE96C372F4A39BB00332B21 /* DoctorSignupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE96C362F4A39BB00332B21 /* DoctorSignupView.swift */; };
+		2EE96C392F4A39DA00332B21 /* PatientSignupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE96C382F4A39DA00332B21 /* PatientSignupView.swift */; };
+		2EE96C3D2F4A540F00332B21 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 2EE96C3C2F4A540F00332B21 /* Supabase */; };
+		2EE96C3F2F4A54A700332B21 /* SupabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE96C3E2F4A54A700332B21 /* SupabaseManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2E8B1D262F49A322005C6B84 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2E8B1D102F49A320005C6B84 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2E8B1D172F49A320005C6B84;
+			remoteInfo = Medilink;
+		};
+		2E8B1D302F49A322005C6B84 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2E8B1D102F49A320005C6B84 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2E8B1D172F49A320005C6B84;
+			remoteInfo = Medilink;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2E106ED82F4AA56600BF615C /* PatientSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientSelectionView.swift; sourceTree = "<group>"; };
+		2E106EDA2F4AA57600BF615C /* DoctorActionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoctorActionView.swift; sourceTree = "<group>"; };
+		2E106EE02F4AAEC800BF615C /* AddPrescriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPrescriptionView.swift; sourceTree = "<group>"; };
+		2E106EE22F4AAEDE00BF615C /* ScheduleCheckupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleCheckupView.swift; sourceTree = "<group>"; };
+		2E106EE42F4AB6F600BF615C /* FeedbackPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackPopupView.swift; sourceTree = "<group>"; };
+		2E106EE62F4AB74700BF615C /* PrescriptionPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrescriptionPreviewView.swift; sourceTree = "<group>"; };
+		2E106EE82F4ABAEB00BF615C /* TwilioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TwilioManager.swift; sourceTree = "<group>"; };
+		2E1C13AD2F4A0D3100053CF5 /* Medicine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Medicine.swift; sourceTree = "<group>"; };
+		2E2ACE6B2F49D4DE00F732AF /* DoctorInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoctorInsightsView.swift; sourceTree = "<group>"; };
+		2E2ACE6D2F49D55F00F732AF /* Prescription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prescription.swift; sourceTree = "<group>"; };
+		2E2ACE6F2F49D66800F732AF /* SetCheckupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetCheckupView.swift; sourceTree = "<group>"; };
+		2E2ACE732F49D6C200F732AF /* PatientCheckupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientCheckupView.swift; sourceTree = "<group>"; };
+		2E2ACE7A2F49F8A400F732AF /* DoctorPrescriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoctorPrescriptionView.swift; sourceTree = "<group>"; };
+		2E2ACE7C2F49F90200F732AF /* PatientPrescriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientPrescriptionView.swift; sourceTree = "<group>"; };
+		2E2ACE7E2F49FC7200F732AF /* PDFGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFGenerator.swift; sourceTree = "<group>"; };
+		2E2ACE802F49FCB000F732AF /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		2E2ACE822F49FDEF00F732AF /* CallManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallManager.swift; sourceTree = "<group>"; };
+		2E2ACE842F49FEFD00F732AF /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		2E2ACE862F49FF5600F732AF /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		2E2ACE882F4A003B00F732AF /* PatientInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientInsightsView.swift; sourceTree = "<group>"; };
+		2E8B1D182F49A320005C6B84 /* Medilink.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Medilink.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E8B1D252F49A322005C6B84 /* MedilinkTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MedilinkTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E8B1D2F2F49A322005C6B84 /* MedilinkUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MedilinkUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2E8B1D472F49AD17005C6B84 /* Doctor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Doctor.swift; sourceTree = "<group>"; };
+		2E8B1D492F49AD61005C6B84 /* Patient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Patient.swift; sourceTree = "<group>"; };
+		2E8B1D4A2F49AD74005C6B84 /* Appointment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appointment.swift; sourceTree = "<group>"; };
+		2E8B1D4B2F49AEFE005C6B84 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		2E8B1D4D2F49AF21005C6B84 /* UserRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRole.swift; sourceTree = "<group>"; };
+		2E8B1D4F2F49AFA1005C6B84 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		2E8B1D512F49B089005C6B84 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		2E8B1D532F49B0AB005C6B84 /* DoctorDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoctorDashboardView.swift; sourceTree = "<group>"; };
+		2E8B1D552F49B119005C6B84 /* PatientDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientDashboardView.swift; sourceTree = "<group>"; };
+		2E8B1D572F49B150005C6B84 /* BookAppointmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookAppointmentView.swift; sourceTree = "<group>"; };
+		2E8B1D592F49B27A005C6B84 /* AppointmentBookingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentBookingView.swift; sourceTree = "<group>"; };
+		2E8B1D5B2F49B547005C6B84 /* MyAppointmentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAppointmentsView.swift; sourceTree = "<group>"; };
+		2E8B1D5D2F49B5A8005C6B84 /* DoctorListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoctorListView.swift; sourceTree = "<group>"; };
+		2E8B1D612F49B7B4005C6B84 /* AppointmentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentDetailView.swift; sourceTree = "<group>"; };
+		2E8B1D632F49B974005C6B84 /* AddPatientView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPatientView.swift; sourceTree = "<group>"; };
+		2E8B1D652F49BD06005C6B84 /* ViewPatientsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewPatientsView.swift; sourceTree = "<group>"; };
+		2E8B1D672F49BE2C005C6B84 /* HealthTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthTask.swift; sourceTree = "<group>"; };
+		2E8B1D692F49BE8E005C6B84 /* AddTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskView.swift; sourceTree = "<group>"; };
+		2E8B1D6D2F49BF31005C6B84 /* DoctorTasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoctorTasksView.swift; sourceTree = "<group>"; };
+		2E8B1D6F2F49BFC8005C6B84 /* PatientTasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientTasksView.swift; sourceTree = "<group>"; };
+		2E8B1D722F49C8EB005C6B84 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		2E8B1D742F49CD02005C6B84 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		2EE96C362F4A39BB00332B21 /* DoctorSignupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoctorSignupView.swift; sourceTree = "<group>"; };
+		2EE96C382F4A39DA00332B21 /* PatientSignupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientSignupView.swift; sourceTree = "<group>"; };
+		2EE96C3E2F4A54A700332B21 /* SupabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2EE96C352F4A1FCF00332B21 /* Exceptions for "Medilink" folder in "Medilink" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Info.plist,
+			);
+			target = 2E8B1D172F49A320005C6B84 /* Medilink */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2E8B1D1A2F49A320005C6B84 /* Medilink */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2EE96C352F4A1FCF00332B21 /* Exceptions for "Medilink" folder in "Medilink" target */,
+			);
+			path = Medilink;
+			sourceTree = "<group>";
+		};
+		2E8B1D282F49A322005C6B84 /* MedilinkTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MedilinkTests;
+			sourceTree = "<group>";
+		};
+		2E8B1D322F49A322005C6B84 /* MedilinkUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MedilinkUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2E8B1D152F49A320005C6B84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EE96C3D2F4A540F00332B21 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E8B1D222F49A322005C6B84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E8B1D2C2F49A322005C6B84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2E8B1D0F2F49A320005C6B84 = {
+			isa = PBXGroup;
+			children = (
+				2E8B1D692F49BE8E005C6B84 /* AddTaskView.swift */,
+				2E8B1D462F49ACD9005C6B84 /* Utils */,
+				2E8B1D452F49ACCE005C6B84 /* Services */,
+				2E8B1D442F49ACC1005C6B84 /* ViewModels */,
+				2E8B1D432F49ACBC005C6B84 /* Views */,
+				2E8B1D422F49ACB2005C6B84 /* Models */,
+				2E8B1D1A2F49A320005C6B84 /* Medilink */,
+				2E8B1D282F49A322005C6B84 /* MedilinkTests */,
+				2E8B1D322F49A322005C6B84 /* MedilinkUITests */,
+				2EE96C3B2F4A539900332B21 /* Frameworks */,
+				2E8B1D192F49A320005C6B84 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2E8B1D192F49A320005C6B84 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2E8B1D182F49A320005C6B84 /* Medilink.app */,
+				2E8B1D252F49A322005C6B84 /* MedilinkTests.xctest */,
+				2E8B1D2F2F49A322005C6B84 /* MedilinkUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2E8B1D422F49ACB2005C6B84 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2E8B1D472F49AD17005C6B84 /* Doctor.swift */,
+				2E1C13AD2F4A0D3100053CF5 /* Medicine.swift */,
+				2E2ACE6D2F49D55F00F732AF /* Prescription.swift */,
+				2E8B1D492F49AD61005C6B84 /* Patient.swift */,
+				2E8B1D4A2F49AD74005C6B84 /* Appointment.swift */,
+				2E8B1D672F49BE2C005C6B84 /* HealthTask.swift */,
+				2E2ACE842F49FEFD00F732AF /* ChatMessage.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2E8B1D432F49ACBC005C6B84 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2E8B1D4F2F49AFA1005C6B84 /* RootView.swift */,
+				2E106ED82F4AA56600BF615C /* PatientSelectionView.swift */,
+				2E2ACE862F49FF5600F732AF /* ChatView.swift */,
+				2E8B1D512F49B089005C6B84 /* LoginView.swift */,
+				2EE96C362F4A39BB00332B21 /* DoctorSignupView.swift */,
+				2E106EE42F4AB6F600BF615C /* FeedbackPopupView.swift */,
+				2E106EE22F4AAEDE00BF615C /* ScheduleCheckupView.swift */,
+				2E106EDA2F4AA57600BF615C /* DoctorActionView.swift */,
+				2E106EE02F4AAEC800BF615C /* AddPrescriptionView.swift */,
+				2E2ACE882F4A003B00F732AF /* PatientInsightsView.swift */,
+				2E106EE82F4ABAEB00BF615C /* TwilioManager.swift */,
+				2E2ACE6F2F49D66800F732AF /* SetCheckupView.swift */,
+				2E2ACE732F49D6C200F732AF /* PatientCheckupView.swift */,
+				2E8B1D6F2F49BFC8005C6B84 /* PatientTasksView.swift */,
+				2EE96C382F4A39DA00332B21 /* PatientSignupView.swift */,
+				2E2ACE6B2F49D4DE00F732AF /* DoctorInsightsView.swift */,
+				2E8B1D552F49B119005C6B84 /* PatientDashboardView.swift */,
+				2E8B1D532F49B0AB005C6B84 /* DoctorDashboardView.swift */,
+				2E8B1D572F49B150005C6B84 /* BookAppointmentView.swift */,
+				2E2ACE7C2F49F90200F732AF /* PatientPrescriptionView.swift */,
+				2E8B1D592F49B27A005C6B84 /* AppointmentBookingView.swift */,
+				2E2ACE802F49FCB000F732AF /* ShareSheet.swift */,
+				2E2ACE7A2F49F8A400F732AF /* DoctorPrescriptionView.swift */,
+				2E106EE62F4AB74700BF615C /* PrescriptionPreviewView.swift */,
+				2E2ACE7E2F49FC7200F732AF /* PDFGenerator.swift */,
+				2E8B1D5B2F49B547005C6B84 /* MyAppointmentsView.swift */,
+				2E8B1D612F49B7B4005C6B84 /* AppointmentDetailView.swift */,
+				2E8B1D652F49BD06005C6B84 /* ViewPatientsView.swift */,
+				2E8B1D632F49B974005C6B84 /* AddPatientView.swift */,
+				2E8B1D5D2F49B5A8005C6B84 /* DoctorListView.swift */,
+				2E8B1D6D2F49BF31005C6B84 /* DoctorTasksView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2E8B1D442F49ACC1005C6B84 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				2E8B1D4B2F49AEFE005C6B84 /* AppState.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2E8B1D452F49ACCE005C6B84 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2E8B1D722F49C8EB005C6B84 /* HealthKitManager.swift */,
+				2E8B1D742F49CD02005C6B84 /* NotificationManager.swift */,
+				2E2ACE822F49FDEF00F732AF /* CallManager.swift */,
+				2EE96C3E2F4A54A700332B21 /* SupabaseManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2E8B1D462F49ACD9005C6B84 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				2E8B1D4D2F49AF21005C6B84 /* UserRole.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		2EE96C3B2F4A539900332B21 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2E8B1D172F49A320005C6B84 /* Medilink */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E8B1D392F49A322005C6B84 /* Build configuration list for PBXNativeTarget "Medilink" */;
+			buildPhases = (
+				2E8B1D142F49A320005C6B84 /* Sources */,
+				2E8B1D152F49A320005C6B84 /* Frameworks */,
+				2E8B1D162F49A320005C6B84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2E8B1D1A2F49A320005C6B84 /* Medilink */,
+			);
+			name = Medilink;
+			packageProductDependencies = (
+				2EE96C3C2F4A540F00332B21 /* Supabase */,
+			);
+			productName = Medilink;
+			productReference = 2E8B1D182F49A320005C6B84 /* Medilink.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2E8B1D242F49A322005C6B84 /* MedilinkTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E8B1D3C2F49A322005C6B84 /* Build configuration list for PBXNativeTarget "MedilinkTests" */;
+			buildPhases = (
+				2E8B1D212F49A322005C6B84 /* Sources */,
+				2E8B1D222F49A322005C6B84 /* Frameworks */,
+				2E8B1D232F49A322005C6B84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2E8B1D272F49A322005C6B84 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2E8B1D282F49A322005C6B84 /* MedilinkTests */,
+			);
+			name = MedilinkTests;
+			packageProductDependencies = (
+			);
+			productName = MedilinkTests;
+			productReference = 2E8B1D252F49A322005C6B84 /* MedilinkTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2E8B1D2E2F49A322005C6B84 /* MedilinkUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E8B1D3F2F49A322005C6B84 /* Build configuration list for PBXNativeTarget "MedilinkUITests" */;
+			buildPhases = (
+				2E8B1D2B2F49A322005C6B84 /* Sources */,
+				2E8B1D2C2F49A322005C6B84 /* Frameworks */,
+				2E8B1D2D2F49A322005C6B84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2E8B1D312F49A322005C6B84 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2E8B1D322F49A322005C6B84 /* MedilinkUITests */,
+			);
+			name = MedilinkUITests;
+			packageProductDependencies = (
+			);
+			productName = MedilinkUITests;
+			productReference = 2E8B1D2F2F49A322005C6B84 /* MedilinkUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2E8B1D102F49A320005C6B84 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					2E8B1D172F49A320005C6B84 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					2E8B1D242F49A322005C6B84 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 2E8B1D172F49A320005C6B84;
+					};
+					2E8B1D2E2F49A322005C6B84 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 2E8B1D172F49A320005C6B84;
+					};
+				};
+			};
+			buildConfigurationList = 2E8B1D132F49A320005C6B84 /* Build configuration list for PBXProject "Medilink" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2E8B1D0F2F49A320005C6B84;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2E2ACE752F49E1B100F732AF /* XCRemoteSwiftPackageReference "twilio-voice-ios" */,
+				2EE96C3A2F4A51F400332B21 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2E8B1D192F49A320005C6B84 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2E8B1D172F49A320005C6B84 /* Medilink */,
+				2E8B1D242F49A322005C6B84 /* MedilinkTests */,
+				2E8B1D2E2F49A322005C6B84 /* MedilinkUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2E8B1D162F49A320005C6B84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E8B1D232F49A322005C6B84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E8B1D2D2F49A322005C6B84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2E8B1D142F49A320005C6B84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E8B1D5A2F49B27A005C6B84 /* AppointmentBookingView.swift in Sources */,
+				2EE96C372F4A39BB00332B21 /* DoctorSignupView.swift in Sources */,
+				2E2ACE812F49FCB000F732AF /* ShareSheet.swift in Sources */,
+				2E8B1D522F49B089005C6B84 /* LoginView.swift in Sources */,
+				2E8B1D6E2F49BF31005C6B84 /* DoctorTasksView.swift in Sources */,
+				2E2ACE8A2F4A05F000F732AF /* Patient.swift in Sources */,
+				2E2ACE872F49FF5600F732AF /* ChatView.swift in Sources */,
+				2E2ACE6C2F49D4DE00F732AF /* DoctorInsightsView.swift in Sources */,
+				2E2ACE832F49FDEF00F732AF /* CallManager.swift in Sources */,
+				2E8B1D642F49B974005C6B84 /* AddPatientView.swift in Sources */,
+				2E2ACE7B2F49F8A400F732AF /* DoctorPrescriptionView.swift in Sources */,
+				2E106EE12F4AAEC800BF615C /* AddPrescriptionView.swift in Sources */,
+				2E106EE92F4ABAEB00BF615C /* TwilioManager.swift in Sources */,
+				2E2ACE7D2F49F90200F732AF /* PatientPrescriptionView.swift in Sources */,
+				2E2ACE702F49D66800F732AF /* SetCheckupView.swift in Sources */,
+				2E2ACE892F4A003B00F732AF /* PatientInsightsView.swift in Sources */,
+				2E8B1D752F49CD02005C6B84 /* NotificationManager.swift in Sources */,
+				2EE96C3F2F4A54A700332B21 /* SupabaseManager.swift in Sources */,
+				2E106EE72F4AB74700BF615C /* PrescriptionPreviewView.swift in Sources */,
+				2E2ACE8B2F4A060A00F732AF /* Doctor.swift in Sources */,
+				2E8B1D732F49C8EB005C6B84 /* HealthKitManager.swift in Sources */,
+				2E106EE52F4AB6F600BF615C /* FeedbackPopupView.swift in Sources */,
+				2E8B1D682F49BE2C005C6B84 /* HealthTask.swift in Sources */,
+				2E8B1D5C2F49B547005C6B84 /* MyAppointmentsView.swift in Sources */,
+				2E8B1D582F49B150005C6B84 /* BookAppointmentView.swift in Sources */,
+				2E8B1D622F49B7B4005C6B84 /* AppointmentDetailView.swift in Sources */,
+				2E106EE32F4AAEDE00BF615C /* ScheduleCheckupView.swift in Sources */,
+				2E2ACE852F49FEFD00F732AF /* ChatMessage.swift in Sources */,
+				2E8B1D4C2F49AEFE005C6B84 /* AppState.swift in Sources */,
+				2E2ACE6E2F49D55F00F732AF /* Prescription.swift in Sources */,
+				2E8B1D502F49AFA1005C6B84 /* RootView.swift in Sources */,
+				2E1C13AE2F4A0D3100053CF5 /* Medicine.swift in Sources */,
+				2E8B1D4E2F49AF21005C6B84 /* UserRole.swift in Sources */,
+				2E2ACE7F2F49FC7200F732AF /* PDFGenerator.swift in Sources */,
+				2E8B1D562F49B119005C6B84 /* PatientDashboardView.swift in Sources */,
+				2E2ACE8C2F4A061600F732AF /* Appointment.swift in Sources */,
+				2E2ACE742F49D6C200F732AF /* PatientCheckupView.swift in Sources */,
+				2E8B1D662F49BD06005C6B84 /* ViewPatientsView.swift in Sources */,
+				2E8B1D6A2F49BE8E005C6B84 /* AddTaskView.swift in Sources */,
+				2EE96C392F4A39DA00332B21 /* PatientSignupView.swift in Sources */,
+				2E106EDB2F4AA57600BF615C /* DoctorActionView.swift in Sources */,
+				2E8B1D5E2F49B5A8005C6B84 /* DoctorListView.swift in Sources */,
+				2E8B1D542F49B0AB005C6B84 /* DoctorDashboardView.swift in Sources */,
+				2E106ED92F4AA56600BF615C /* PatientSelectionView.swift in Sources */,
+				2E8B1D702F49BFC8005C6B84 /* PatientTasksView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E8B1D212F49A322005C6B84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E8B1D2B2F49A322005C6B84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2E8B1D272F49A322005C6B84 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2E8B1D172F49A320005C6B84 /* Medilink */;
+			targetProxy = 2E8B1D262F49A322005C6B84 /* PBXContainerItemProxy */;
+		};
+		2E8B1D312F49A322005C6B84 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2E8B1D172F49A320005C6B84 /* Medilink */;
+			targetProxy = 2E8B1D302F49A322005C6B84 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2E8B1D372F49A322005C6B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2E8B1D382F49A322005C6B84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2E8B1D3A2F49A322005C6B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Medilink/Medilink.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Medilink/Info.plist;
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Medilink reads your step count to track daily activity and provide gentle health insights.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Medilink may write health-related progress such as task completion.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrm.Medilink;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2E8B1D3B2F49A322005C6B84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Medilink/Medilink.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Medilink/Info.plist;
+				INFOPLIST_KEY_NSHealthClinicalHealthRecordsShareUsageDescription = "Medilink reads your step count to track daily activity and provide gentle health insights.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Medilink may write health-related progress such as task completion.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrm.Medilink;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2E8B1D3D2F49A322005C6B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrm.MedilinkTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Medilink.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Medilink";
+			};
+			name = Debug;
+		};
+		2E8B1D3E2F49A322005C6B84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrm.MedilinkTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Medilink.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Medilink";
+			};
+			name = Release;
+		};
+		2E8B1D402F49A322005C6B84 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrm.MedilinkUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Medilink;
+			};
+			name = Debug;
+		};
+		2E8B1D412F49A322005C6B84 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3W5LL54Y7U;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrm.MedilinkUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Medilink;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E8B1D132F49A320005C6B84 /* Build configuration list for PBXProject "Medilink" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E8B1D372F49A322005C6B84 /* Debug */,
+				2E8B1D382F49A322005C6B84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E8B1D392F49A322005C6B84 /* Build configuration list for PBXNativeTarget "Medilink" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E8B1D3A2F49A322005C6B84 /* Debug */,
+				2E8B1D3B2F49A322005C6B84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E8B1D3C2F49A322005C6B84 /* Build configuration list for PBXNativeTarget "MedilinkTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E8B1D3D2F49A322005C6B84 /* Debug */,
+				2E8B1D3E2F49A322005C6B84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2E8B1D3F2F49A322005C6B84 /* Build configuration list for PBXNativeTarget "MedilinkUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E8B1D402F49A322005C6B84 /* Debug */,
+				2E8B1D412F49A322005C6B84 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2E2ACE752F49E1B100F732AF /* XCRemoteSwiftPackageReference "twilio-voice-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/twilio/twilio-voice-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.13.6;
+			};
+		};
+		2EE96C3A2F4A51F400332B21 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2EE96C3C2F4A540F00332B21 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2EE96C3A2F4A51F400332B21 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2E8B1D102F49A320005C6B84 /* Project object */;
+}
